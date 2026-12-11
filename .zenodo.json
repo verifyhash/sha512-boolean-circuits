@@ -1,0 +1,21 @@
+{
+  "title": "SHA-512 Boolean Circuits: 289,811 Gates (57,566 ANDs) and AND-Depth 685",
+  "upload_type": "software",
+  "description": "<p>Six verified FIPS 180-4 SHA-512 compression Boolean circuits over {AND, XOR, XNOR} (zero NOT gates, zero dead gates). On the 1,536-input Bristol Fashion specification (sha512.txt: 349,617 gates, 57,947 AND, 4,946 INV, AD=3,303), this release provides 289,811 gates (57,566 AND, 0 NOT), a depth-reduced low-AND variant at 290,341 gates (57,971 AND, AD=3286), and a low-depth Sklansky variant at AD=685 (GD=1,676), plus three fixed-IV 1,024-input variants down to 283,973 gates (56,697 AND) and AD=677. No claim of proven global lower-bound optimality is made.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SHA-512",
+    "FIPS 180-4",
+    "Boolean circuit",
+    "Bristol Fashion",
+    "multiplicative complexity",
+    "AND-depth",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these SHA-512 Boolean circuits, please cite this release."
+title: "SHA-512 Boolean Circuits: 289,811 Gates (57,566 ANDs) and AND-Depth 685"
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/sha512-boolean-circuits"
